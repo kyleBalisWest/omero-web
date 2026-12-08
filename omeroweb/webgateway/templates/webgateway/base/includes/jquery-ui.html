@@ -18,8 +18,8 @@
 -->
 {% endcomment %}
 
-<link rel="stylesheet" href="{% static "3rdparty/jquery-ui-1.13.2/css/jquery-ui.css" %}" type="text/css" />
-<script type="text/javascript" src="{% static "3rdparty/jquery-ui-1.13.2/js/jquery-ui.js" %}"></script>
+{% load django_vite %}
+{% vite_asset "js/index.js" %}
 
 <!-- Disable JQuery UI Tabs Keyboard Navigation -->
 <script type="text/javascript">
