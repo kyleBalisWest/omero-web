@@ -27,6 +27,7 @@
 #
 import importlib
 import os.path
+from pathlib import Path
 import sys
 import logging
 import omero
@@ -1576,6 +1577,7 @@ INSTALLED_APPS = (
     "django.contrib.contenttypes",
     "django.contrib.sessions",
     "django.contrib.sites",
+    "django_vite",
 )
 
 # ADDITONAL_APPS: We import any settings.py from apps. This allows them to
@@ -1680,6 +1682,16 @@ PIPELINE = {
             "output_filename": "omeroweb.viewer.min.js",
         }
     },
+}
+
+BASE_DIR = Path(__file__).resolve().parent
+
+# TODO Append to STATICFILES_DIRS instead of setting it's value
+STATICFILES_DIRS = [BASE_DIR / "vite_assets_dist"]
+DJANGO_VITE = {
+    "default": {
+        "dev_mode": DEBUG,
+    }
 }
 
 # Prevent scripting attacks from obtaining session cookie

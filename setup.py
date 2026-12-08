@@ -65,6 +65,7 @@ setup(
         "portalocker",
         "packaging",
         "importlib-resources",
+        "django-vite"
     ],
     include_package_data=True,
     tests_require=["pytest"],
