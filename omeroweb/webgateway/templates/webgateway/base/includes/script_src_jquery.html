@@ -17,8 +17,8 @@
   along with this program.  If not, see <http://www.gnu.org/licenses/>.
 -->
 {% endcomment %}
-
-<script src="{% static '3rdparty/jquery-3.6.2.min.js' %}"></script>
+{% load django_vite %}
+{% vite_asset "js/index.js" %}
 
 <script type="text/javascript" src="{% static "webgateway/js/ome.csrf.js"|add:url_suffix %}"></script>
 

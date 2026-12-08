@@ -8,7 +8,8 @@ Download files
 
 
 {% block script %}
-    {% include "webgateway/base/includes/script_src_jquery.html" %}
+    {% load django_vite %}
+    {% vite_asset "js/index.js" %}
 {% endblock %}
 
 

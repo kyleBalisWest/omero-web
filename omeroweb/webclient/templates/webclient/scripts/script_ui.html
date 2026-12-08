@@ -92,7 +92,8 @@
 
 {% block script %}
     {{ block.super }}
-    {% include "webgateway/base/includes/script_src_jquery.html" %}
+    {% load django_vite %}
+    {% vite_asset "js/index.js" %}
     {% include "webgateway/base/includes/script_src_popup.html" %}
     {% include "webgateway/base/includes/jquery-ui.html" %}
     <script type="text/javascript" src="{% static "3rdparty/jquery.form-4.3.1-custom.js" %}"></script>
