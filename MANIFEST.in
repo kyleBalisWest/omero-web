@@ -7,4 +7,5 @@ recursive-include omeroweb/webclient/templates *
 recursive-include omeroweb/webgateway/static *
 recursive-include omeroweb/webgateway/templates *
 recursive-include omeroweb/templates *
+recursive-include omeroweb/vite_assets_dist *
 include omeroweb/license/agpl-3.0.txt
