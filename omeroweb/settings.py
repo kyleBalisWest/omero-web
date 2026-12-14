@@ -1691,6 +1691,7 @@ STATICFILES_DIRS = [BASE_DIR / "vite_assets_dist"]
 DJANGO_VITE = {
     "default": {
         "dev_mode": DEBUG,
+        "manifest_path": BASE_DIR / "vite_assets_dist" / ".vite" / "manifest.json"
     }
 }
 
